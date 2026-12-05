@@ -5,6 +5,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
+    <script src="./js/index.js" defer></script>
     <title>나만의 맛집지도</title>
 </head>
 
@@ -17,7 +18,12 @@
     <main>
         <section class="list">
             <h2>내 맛집 목록</h2>
-            <p>아직 저장한 맛집이 없습니다.</p>
+
+            <label for="place_name">맛집 이름</label>
+            <input type="text" id="place_name" placeholder="맛집 이름 입력">
+            <button type="button" id="btn_add">추가</button>
+
+            <ul id="place_list"></ul>
         </section>
 
         <section class="map">
