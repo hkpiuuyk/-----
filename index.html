@@ -6,7 +6,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="./css/style.css">
     <script src="./js/index.js" defer></script>
-    <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0a9d2083d30d81447e5b8a348c9ca32a&libraries=services"></script>
+    <script
+        src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0a9d2083d30d81447e5b8a348c9ca32a&libraries=services"></script>
     <title>나만의 맛집지도</title>
 </head>
 
@@ -27,9 +28,13 @@
             <ul id="place_list"></ul>
         </section>
 
-        <section class="map">
-            <h2>지도</h2>
-            <div id="map">지도가 표시될 자리입니다.</div>
+        <section class="list">
+            <h2>가게 검색</h2>
+            <label for="place_name">맛집 이름</label>
+            <input type="text" id="place_name" placeholder="예: 강남역 김밥">
+            <button type="button" id="btn_search">검색</button>
+            <button type="button" id="btn_location">현재 위치</button>
+            <ul id="place_list"></ul>
         </section>
     </main>
 </body>
