@@ -26,4 +26,16 @@ button.addEventListener("click", function () {
     // 입력창 비우고 다시 입력할 수 있게 하기
     input.value = "";
     input.focus();
+
+    // 지도를 넣을 HTML 요소 선택
+    const mapContainer = document.querySelector("#map");
+
+    // 지도의 시작 위치와 확대 정도
+    const mapOption = {
+        center: new kakao.maps.LatLng(37.5665, 126.9780),
+        level: 3
+    };
+
+    // 지도 생성
+    const map = new kakao.maps.Map(mapContainer, mapOption);
 });
