@@ -18,27 +18,32 @@
     </header>
 
     <main>
-        <section class="list">
-            <h2>내 맛집 목록</h2>
+        <div class="place_panel">
+            <!-- 왼쪽: 추가한 맛집 -->
+            <section class="list">
+                <h2>내 맛집 목록</h2>
+                <ul id="saved_list"></ul>
+            </section>
 
-            <label for="place_name">맛집 이름</label>
-            <input type="text" id="place_name" placeholder="맛집 이름 입력">
-            <button type="button" id="btn_add">추가</button>
+            <!-- 오른쪽: 가게 검색 -->
+            <section class="search">
+                <h2>가게 검색</h2>
 
-            <ul id="place_list"></ul>
-        </section>
+                <label for="place_name">맛집 이름</label>
+
+                <div class="search_box">
+                    <input type="text" id="place_name" placeholder="예: 강남역 김밥">
+                    <button type="button" id="btn_search">검색</button>
+                </div>
+
+                <ul id="place_list"></ul>
+            </section>
+        </div>
 
         <section class="map">
             <h2>지도</h2>
-            <div id="map">지도가 표시될 자리입니다.</div>
-            <section class="list">
-                <h2>가게 검색</h2>
-                <label for="place_name">맛집 이름</label>
-                <input type="text" id="place_name" placeholder="예: 강남역 김밥">
-                <button type="button" id="btn_search">검색</button>
-                <button type="button" id="btn_location">현재 위치</button>
-                <ul id="place_list"></ul>
-            </section>
+            <button type="button" id="btn_location">현재 위치</button>
+            <div id="map"></div>
         </section>
     </main>
 </body>
