@@ -4,21 +4,57 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>나만의 맛집 목록</title>
+    <title>나만의 맛집지도</title>
+
     <link rel="stylesheet" href="./css/style.css">
+    <script src="https://dapi.kakao.com/v2/maps/sdk.js?appkey=0a9d2083d30d81447e5b8a348c9ca32a&libraries=services"></script>
+    <script src="./js/index.js" defer></script>
 </head>
 
 <body>
-    <main>
-        <h1>나만의 맛집 목록</h1>
-        <p>내가 좋아하는 맛집을 모아 놓은 곳</p>
+    <header>
+        <h1>나만의 맛집지도</h1>
+        <p>내가 좋아하는 맛집을 기록해 보세요.</p>
+    </header>
 
-        <!-- 가게를 추가하려면 li를 한 줄 더 적어 주세요 -->
-        <ul>
-            <li>맛집 이름 1</li>
-            <li>맛집 이름 2</li>
-            <li>맛집 이름 3</li>
-        </ul>
+    <main>
+        <div class="place_panel">
+            <!-- 왼쪽: HTML에 직접 이름 추가 -->
+            <section class="panel">
+                <h2>내 맛집 목록</h2>
+
+                <ul id="saved_list">
+                    <li>김밥천국</li>
+                    <li>홍콩반점</li>
+                    <li>맘스터치</li>
+                </ul>
+            </section>
+
+            <!-- 오른쪽: 가게 검색 -->
+            <section class="panel">
+                <h2>가게 검색</h2>
+
+                <label for="place_name">맛집 이름</label>
+
+                <div class="search_box">
+                    <input type="text" id="place_name"
+                        placeholder="예: 강남역 김밥">
+                    <button type="button" id="btn_search">검색</button>
+                </div>
+
+                <ul id="place_list"></ul>
+            </section>
+        </div>
+
+        <!-- 기존 지도 -->
+        <section class="map_panel">
+            <div class="map_header">
+                <h2>지도</h2>
+                <button type="button" id="btn_location">현재 위치</button>
+            </div>
+
+            <div id="map"></div>
+        </section>
     </main>
 </body>
 
